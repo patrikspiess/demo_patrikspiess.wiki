@@ -1,1 +1,1 @@
-[Migros](https://www.migros.ch/assets/mgb-favicons/icon-512x512.png | width=100)
+My sidebar does not contain any useful information
