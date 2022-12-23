@@ -1,3 +1,3 @@
 Useful links:
 
-[Documentation](https://readthedocs.org/projects/demo-patrikspiess/)
+[Documentation](https://demo-patrikspiess.readthedocs.io/en/latest/)
