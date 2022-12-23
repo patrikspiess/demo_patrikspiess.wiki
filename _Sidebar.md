@@ -1,1 +1,3 @@
-My sidebar does not contain any useful information
+Useful links:
+
+[Documentation](https://readthedocs.org/projects/demo-patrikspiess/)
