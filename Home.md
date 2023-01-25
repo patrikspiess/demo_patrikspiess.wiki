@@ -3,7 +3,7 @@ Welcome to this demo wiki!
 
 ***
 
-Here it would be possible to add documentation for topics which should not be added to the source-code itself. Therefore this documentation will not be present on readthedocs. I leavit up to you to decide it that makes any sense.
+Here it would be possible to add documentation for topics which should not be added to the source-code itself. Therefore this documentation will not be present on readthedocs. I leave it up to you to decide if that makes any sense.
 
 ## Important Topic
 
